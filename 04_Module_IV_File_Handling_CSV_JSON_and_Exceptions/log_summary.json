@@ -1,0 +1,11 @@
+{
+    "log_file": "application.log",
+    "total_lines": 7,
+    "level_counts": {
+        "INFO": 3,
+        "WARNING": 2,
+        "ERROR": 2
+    },
+    "filtered_level": "ERROR",
+    "matched_count": 2
+}

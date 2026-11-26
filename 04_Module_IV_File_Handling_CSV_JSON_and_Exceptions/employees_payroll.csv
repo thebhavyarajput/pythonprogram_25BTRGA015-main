@@ -1,0 +1,3 @@
+emp_id,name,designation,basic_salary,hra,da,gross_salary,pf_deduction,tax_deduction,net_salary
+EMP101,Neha Kulkarni,Software Engineer,60000.00,12000.00,9000.00,81000.00,7200.00,8100.00,65700.00
+EMP102,Arjun Menon,Junior Analyst,35000.00,7000.00,5250.00,47250.00,4200.00,2362.50,40687.50

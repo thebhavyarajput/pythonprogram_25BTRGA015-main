@@ -1,0 +1,4 @@
+STUDENT DATA REPORT
+=======================================================
+25CSE101     | Meera Iyer           | CSE    |  91.00%
+25CSE102     | Vikram Das           | CSE    |  93.20%

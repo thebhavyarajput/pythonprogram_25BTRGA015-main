@@ -1,0 +1,12 @@
+{
+    "25CSE101": {
+        "name": "Meera Iyer",
+        "department": "CSE",
+        "percentage": 91.0
+    },
+    "25CSE102": {
+        "name": "Vikram Das",
+        "department": "CSE",
+        "percentage": 93.2
+    }
+}
